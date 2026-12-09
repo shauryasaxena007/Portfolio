@@ -1,8 +1,8 @@
 export const projects = [
      {
-        title: "Sapience",
+        title: "Sapience AI",
         description: "Sapience: AI search that saves to your OneNote",
-        tech: ["HTML5", "CSS", "JavaScript(ES6)","Flexbox", "MySQL", "API", "oneNote", "Bootstrap"],
+        tech: ["HTML5", "CSS", "JavaScript(ES6)", "React", "Express", "Node", "Flexbox", "MySQL", "API", "oneNote", "Bootstrap"],
         link: "https://github.com/shauryasaxena007/Sapience---AI-Engine.git",
          image: "/images/AI_sap.png"
     },

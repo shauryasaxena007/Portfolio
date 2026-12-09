@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 
 const achievements = [
+  { title: "Data Science and ML Certification", year: "2026", image: "/images/DS&ML.png" },
   { title: "Python From Scratch Certification", year: "2026", image: "/images/python.png" },
   { title: "SQL Certification", year: "2026", image: "/images/SQL.png" },
   { title: "Employability Enhancement Certification", year: "2026", image: "/images/Em En.png" },
